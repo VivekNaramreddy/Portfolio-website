@@ -72,7 +72,7 @@ export default function Navbar() {
             <IconGithub size={18} />
           </a>
           <a
-            href="www.linkedin.com/in/vivek-vardhan-reddy-naramreddy-020650448"
+            href="https://www.linkedin.com/in/vivek-vardhan-reddy-naramreddy-020650448"
             target="_blank"
             rel="noopener noreferrer"
             className="text-[#9a9a94] hover:text-[#ede9e3] transition-colors duration-200"
@@ -113,7 +113,7 @@ export default function Navbar() {
           ))}
           <div className="flex gap-4 pt-2">
             <a href="https://github.com/VivekNaramreddy" target="_blank" rel="noopener noreferrer" className="text-[#7a7a74]"><IconGithub /></a>
-            <a href="https://www.linkedin.com/in/vivek-vardhan-reddy-naramreddy-954347285/" target="_blank" rel="noopener noreferrer" className="text-[#7a7a74]"><IconLinkedIn /></a>
+            <a href="https://www.linkedin.com/in/vivek-vardhan-reddy-naramreddy-020650448" target="_blank" rel="noopener noreferrer" className="text-[#7a7a74]"><IconLinkedIn /></a>
           </div>
         </div>
       )}

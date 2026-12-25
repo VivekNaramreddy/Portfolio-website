@@ -36,7 +36,7 @@ export default function Contact() {
               Send an Email
             </a>
             <a
-              href="www.linkedin.com/in/vivek-vardhan-reddy-naramreddy-020650448"
+              href="https://www.linkedin.com/in/vivek-vardhan-reddy-naramreddy-020650448"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2.5 px-6 py-3 rounded-full border border-[#2e2e2b] text-[#ede9e3] text-sm font-medium tracking-wide hover:border-[#4a4a46] hover:bg-[#131312] transition-all duration-200"

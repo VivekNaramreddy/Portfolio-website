@@ -14,7 +14,7 @@ export default function Footer() {
           <a href="https://github.com/VivekNaramreddy" target="_blank" rel="noopener noreferrer" className="text-[#6a6a64] hover:text-[#7a7a74] transition-colors duration-200">
             <IconGithub size={16} />
           </a>
-          <a href="https://www.linkedin.com/in/vivek-vardhan-reddy-naramreddy-954347285/" target="_blank" rel="noopener noreferrer" className="text-[#6a6a64] hover:text-[#7a7a74] transition-colors duration-200">
+          <a href="www.linkedin.com/in/vivek-vardhan-reddy-naramreddy-020650448" target="_blank" rel="noopener noreferrer" className="text-[#6a6a64] hover:text-[#7a7a74] transition-colors duration-200">
             <IconLinkedIn size={16} />
           </a>
           <a

@@ -72,7 +72,7 @@ export default function Navbar() {
             <IconGithub size={18} />
           </a>
           <a
-            href="https://www.linkedin.com/in/vivek-vardhan-reddy-naramreddy-954347285/"
+            href="www.linkedin.com/in/vivek-vardhan-reddy-naramreddy-020650448"
             target="_blank"
             rel="noopener noreferrer"
             className="text-[#9a9a94] hover:text-[#ede9e3] transition-colors duration-200"
